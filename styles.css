@@ -115,9 +115,9 @@ p { margin: 0 0 1.1em; }
   -webkit-backdrop-filter: saturate(1.4) blur(10px);
   border-bottom: 1px solid var(--line);
 }
-.header-top { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 76px; }
+.header-top { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 92px; }
 .brand { display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--ink); min-width: 0; }
-.brand-logo { flex: none; width: 40px; height: 52px; color: var(--gold); }
+.brand-logo { flex: none; width: 56px; height: 74px; color: var(--gold); }
 .brand-text { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; }
 .brand-name { font: 500 1.2rem/1.2 var(--font-serif); color: var(--brand-ink); }
 .brand-role { font-size: .8125rem; color: var(--muted); }
@@ -382,10 +382,10 @@ p { margin: 0 0 1.1em; }
 @media (max-width: 767px) {
   body { font-size: 1rem; }
   .container { padding: 0 20px; }
-  .header-top { height: 68px; gap: 12px; }
+  .header-top { height: 76px; gap: 12px; }
   .btn-header { display: none; }
   .brand { gap: 12px; }
-  .brand-logo { width: 34px; height: 44px; }
+  .brand-logo { width: 44px; height: 58px; }
   .header-phone { display: none; }
   .brand-name { font-size: 1.06rem; }
   .brand-role { font-size: .75rem; }
