@@ -140,6 +140,26 @@ p { margin: 0 0 1.1em; }
 .site-nav a:hover { color: var(--brand); }
 .site-nav a[aria-current="page"] { color: var(--brand); border-bottom-color: var(--brand); }
 
+/* Αναδιπλούμενο μενού «Τομείς» */
+.site-nav li { position: relative; }
+.sub-toggle {
+  display: flex; align-items: center; gap: 6px; padding: 14px 0; margin-bottom: -1px;
+  background: none; border: 0; border-bottom: 2px solid transparent; cursor: pointer;
+  font: 500 .9375rem/1.7 var(--font-sans); color: var(--ink); white-space: nowrap;
+}
+.sub-toggle svg { width: 15px; height: 15px; transition: transform .2s; }
+.sub-toggle:hover, .sub-toggle.is-current { color: var(--brand); }
+.sub-toggle.is-current { border-bottom-color: var(--brand); }
+.site-nav .sub {
+  display: none; position: absolute; top: 100%; left: -18px; z-index: 120;
+  flex-direction: column; gap: 0; min-width: 340px; padding: 8px;
+  background: #fff; border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow);
+}
+.has-sub:hover .sub, .has-sub:focus-within .sub, .sub-toggle[aria-expanded="true"] + .sub { display: flex; }
+.has-sub:hover .sub-toggle svg, .sub-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
+.site-nav .sub a { padding: 10px 14px; margin: 0; border: 0; border-radius: 8px; white-space: normal; line-height: 1.4; }
+.site-nav .sub a:hover, .site-nav .sub a[aria-current="page"] { background: var(--brand-tint); color: var(--brand); }
+
 .nav-toggle {
   display: none; align-items: center; justify-content: center;
   width: 46px; height: 46px; padding: 0;
@@ -218,9 +238,14 @@ p { margin: 0 0 1.1em; }
 .concern:hover { border-color: var(--brand); box-shadow: var(--shadow); transform: translateY(-3px); color: var(--ink); }
 .concern h3 { margin: 6px 0 0; font-size: 1.2rem; color: var(--brand-ink); }
 .concern p { margin: 0; color: var(--muted); flex: 1; }
+.concern-cta { background: var(--brand); border-color: var(--brand); color: #fff; }
+.concern-cta h3, .concern-cta .link-arrow { color: #fff; }
+.concern-cta p { color: rgba(255, 255, 255, .85); }
+.concern-cta .icon-badge { background: rgba(255, 255, 255, .14); color: #fff; }
+.concern-cta:hover { color: #fff; border-color: var(--brand-dark); background: var(--brand-dark); }
 
 .split { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 64px; align-items: start; }
-.split-body .lead { color: var(--ink); margin-bottom: 0; }
+.split-body .lead { color: var(--ink); }
 
 /* ---------- Μπάντα επικοινωνίας ---------- */
 .cta-band {
@@ -247,6 +272,10 @@ p { margin: 0 0 1.1em; }
 
 .prose { max-width: 68ch; }
 .prose h2 { margin-top: 1.8em; }
+.prose-block h2 { font-size: clamp(1.4rem, 2.3vw, 1.8rem); }
+.h1-sub, .h2-sub { font-family: var(--font-sans); font-size: .42em; font-weight: 500; letter-spacing: .02em; color: var(--muted); vertical-align: middle; white-space: nowrap; }
+.h2-sub { font-size: .55em; }
+.hero-focus { font-size: .95rem; font-weight: 600; color: var(--gold); letter-spacing: .01em; margin-bottom: 18px; }
 .prose .lead { color: var(--ink); }
 
 /* Ο ιατρός */
@@ -271,6 +300,9 @@ p { margin: 0 0 1.1em; }
 .toc a:hover { color: var(--brand); border-left-color: var(--brand); }
 .topic { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 28px; padding: 44px 0; border-top: 1px solid var(--line); }
 .topic:first-child { padding-top: 0; border-top: 0; }
+.topic-intro { padding-bottom: 8px; }
+.topic-intro p { max-width: 68ch; }
+.topic-intro .lead { color: var(--ink); }
 .topic:last-child { padding-bottom: 0; }
 .topic h2 { font-size: clamp(1.4rem, 2.2vw, 1.75rem); margin-top: 8px; }
 .topic p { max-width: 68ch; }
@@ -298,13 +330,23 @@ p { margin: 0 0 1.1em; }
 .pub-meta { display: flex; flex-direction: column; gap: 4px; padding-top: 6px; }
 .pub-journal { font: italic 500 1.1rem/1.35 var(--font-serif); color: var(--brand-ink); }
 .pub-year { font-size: .9rem; color: var(--muted); }
-.pub h2 { font-size: clamp(1.35rem, 2.1vw, 1.7rem); }
+.pub h2, .pub h3 { font-family: var(--font-serif); font-weight: 500; font-size: clamp(1.3rem, 2vw, 1.6rem); color: var(--brand-ink); }
+.pubs-head { margin: 56px 0 8px; }
+.research-layout, .office-layout { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .9fr); gap: 64px; align-items: start; }
+.interests { background: var(--brand-tint); border-radius: var(--radius-lg); padding: 32px; }
+.interests h2 { font-size: 1.4rem; margin-bottom: 18px; }
+.checklist { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.checklist li { display: flex; gap: 12px; align-items: flex-start; line-height: 1.5; }
+.checklist svg { width: 18px; height: 18px; flex: none; margin-top: 3px; color: var(--brand); }
 .pub p { max-width: 68ch; }
 
 /* Επικοινωνία */
 .contact-grid { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: 32px; align-items: stretch; }
 .contact-card { background: var(--sand); border-radius: var(--radius-lg); padding: 40px; }
-.contact-card h2 { margin-bottom: 24px; }
+.contact-card h2 { margin-bottom: 4px; }
+.office-card h2 { margin-bottom: 20px; }
+.contact-intro { color: var(--muted); margin-bottom: 24px; }
+.contact-role { color: var(--brand); font-weight: 600; margin-bottom: 20px; }
 .contact-card .btn-row { flex-direction: column; }
 .contact-card .btn { width: 100%; }
 .contact-item { display: flex; gap: 16px; align-items: flex-start; padding: 20px 0; border-top: 1px solid var(--line); }
@@ -336,6 +378,7 @@ p { margin: 0 0 1.1em; }
 .footer-nav li { margin-bottom: 10px; break-inside: avoid; }
 .footer-bottom { border-top: 1px solid rgba(255, 255, 255, .12); padding: 20px 0; font-size: .85rem; color: rgba(255, 255, 255, .55); }
 .footer-bottom p { margin: 0; }
+.footer-bottom .disclaimer { margin-bottom: 6px; color: rgba(255, 255, 255, .7); }
 
 /* ---------- Μικρότερες οθόνες υπολογιστή ---------- */
 @media (max-width: 1199px) {
@@ -349,6 +392,13 @@ p { margin: 0 0 1.1em; }
 
 /* ---------- Tablet ---------- */
 @media (max-width: 1023px) {
+  .research-layout, .office-layout { grid-template-columns: 1fr; gap: 40px; }
+  .sub-toggle { width: 100%; padding: 14px 0; margin: 0; border-bottom: 1px solid var(--line); cursor: default; font-size: 1rem; color: var(--muted); }
+  .sub-toggle.is-current { border-bottom-color: var(--line); }
+  .sub-toggle svg { display: none; }
+  .site-nav .sub { display: flex; position: static; min-width: 0; padding: 0 0 0 16px; border: 0; border-radius: 0; box-shadow: none; }
+  .site-nav .sub a { padding: 12px 0; border-bottom: 1px solid var(--line); border-radius: 0; }
+  .site-nav .sub a:hover, .site-nav .sub a[aria-current="page"] { background: none; }
   [id] { scroll-margin-top: 96px; }
   .header-address { display: none; }
   .nav-toggle { display: inline-flex; }

@@ -9,20 +9,20 @@
 |---|---|
 | Αρχική | `index.html` |
 | Ο ιατρός | `o-iatros.html` |
-| Γυναικολογία & Μαιευτική | `gynaikologia-maieftiki.html` |
-| Γυναικολογική ογκολογία | `gynaikologiki-ogkologia.html` |
-| Πρώτη επίσκεψη | `proti-episkepsi.html` |
+| Τομείς → Γυναικολογία | `gynaikologia.html` |
+| Τομείς → Παθολογία Τραχήλου – HPV – Κολποσκόπηση | `trachilos-hpv-kolposkopisi.html` |
+| Τομείς → Γυναικολογική Ογκολογία | `gynaikologiki-ogkologia.html` |
+| Τομείς → Χειρουργική Γυναικολογία | `cheirourgiki-gynaikologia.html` |
+| Τομείς → Μαιευτική | `maieftiki.html` |
 | Επιστημονικό έργο | `epistimoniko-ergo.html` |
+| Το ιατρείο | `to-iatreio.html` |
 | Επικοινωνία | `epikoinonia.html` |
 
-Άλλα αρχεία: `styles.css` (εμφάνιση), `main.js` (μενού κινητού),
-`favicon.svg` (εικονίδιο καρτέλας), `404.html` (σελίδα «δεν βρέθηκε»),
-`images/` (φωτογραφίες).
+Κείμενα: «ΚΕΙΜΕΝΑ ΠΡΟΣΩΠΙΚΗΣ ΙΑΤΡΙΚΗΣ ΙΣΤΟΣΕΛΙΔΑΣ» (νέα έκδοση).
 
 ## Στοιχεία (από την επαγγελματική κάρτα)
 
-Τηλέφωνο 697 493 0699 · vlygizos@gmail.com · Σεμιτέλου 5, έναντι Μεγάρου
-Μουσικής, 115 28 Αθήνα · MD, MSc, PhD(c) · Μαιευτήρας – Χειρουργός Γυναικολόγος.
+Τηλέφωνο 697 493 0699 · vlygizos@gmail.com · Σεμιτέλου 5, Πλατεία Μαβίλη, Αθήνα · MD, MSc, PhD(c) · Μαιευτήρας – Χειρουργός Γυναικολόγος.
 
 ## Λογότυπο
 
