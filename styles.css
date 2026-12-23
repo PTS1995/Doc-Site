@@ -370,6 +370,7 @@ p { margin: 0 0 1.1em; }
 .footer-grid { display: grid; grid-template-columns: 1fr 1.35fr auto; gap: 48px; padding-bottom: 48px; }
 .footer-name { font: 500 1.3rem/1.3 var(--font-serif); color: #fff; margin-bottom: 4px; }
 .footer-role { margin-bottom: 16px; }
+.footer-latin { margin: 0 0 4px; font-size: .9rem; letter-spacing: .02em; color: rgba(255, 255, 255, .6); }
 .footer-logo { display: block; width: 44px; height: 58px; margin-bottom: 18px; color: var(--gold-light); }
 .footer-contact { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .footer-contact a { display: inline-flex; align-items: flex-start; gap: 10px; }
