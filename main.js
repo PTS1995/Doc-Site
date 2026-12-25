@@ -43,38 +43,47 @@
   document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = year; });
 })();
 
-/* Εισαγωγικό βίντεο: άλλο αρχείο σε κινητό, κουμπί παύσης, χωρίς αυτόματη
-   αναπαραγωγή όταν ο επισκέπτης έχει ζητήσει λιγότερη κίνηση. */
+/* Καρουζέλ στην Αρχική: αλλάζει μόνο του κάθε 5 δευτερόλεπτα, με βέλη, τελείες,
+   σύρσιμο και παύση. Μένει ακίνητο αν ο επισκέπτης έχει ζητήσει λιγότερη κίνηση. */
 (function () {
-  var video = document.querySelector('.intro video');
-  if (!video) return;
-  var button = document.querySelector('.intro-toggle');
-  var narrow = window.matchMedia('(max-width: 767px)');
-  var saver = navigator.connection && navigator.connection.saveData;
-  var wants = !saver && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var root = document.querySelector('.intro');
+  if (!root) return;
+  var slides = root.querySelectorAll('.slide');
+  var dots = root.querySelectorAll('.intro-dots button');
+  var toggle = root.querySelector('.intro-toggle');
+  var current = 0, timer = null, startX = null, startY = 0;
+  var playing = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  function go(n) {
+    current = (n + slides.length) % slides.length;
+    slides.forEach(function (s, i) { s.classList.toggle('is-active', i === current); });
+    dots.forEach(function (d, i) {
+      if (i === current) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
+    });
+    schedule();
+  }
+  function schedule() {
+    clearTimeout(timer);
+    if (playing && !document.hidden) timer = setTimeout(function () { go(current + 1); }, 5000);
+  }
   function show() {
-    button.classList.toggle('is-paused', video.paused);
-    button.setAttribute('aria-label', video.paused ? 'Αναπαραγωγή βίντεο' : 'Παύση βίντεο');
+    toggle.classList.toggle('is-paused', !playing);
+    toggle.setAttribute('aria-label', playing ? 'Παύση εναλλαγής' : 'Αυτόματη εναλλαγή');
   }
-  function start() {
-    if (!video.getAttribute('src')) video.src = narrow.matches ? video.dataset.narrow : video.dataset.wide;
-    var p = video.play();
-    if (p) p.catch(show);
-  }
-  video.muted = true;
-  video.addEventListener('play', show);
-  video.addEventListener('pause', show);
-  button.addEventListener('click', function () {
-    wants = video.paused;
-    if (wants) start(); else video.pause();
+  root.querySelectorAll('[data-step]').forEach(function (b) {
+    b.addEventListener('click', function () { go(current + Number(b.dataset.step)); });
   });
-  if (narrow.addEventListener) narrow.addEventListener('change', function () {
-    video.removeAttribute('src');
-    video.load();
-    if (wants) start(); else show();
-  });
-  button.hidden = false;
+  dots.forEach(function (d, i) { d.addEventListener('click', function () { go(i); }); });
+  toggle.addEventListener('click', function () { playing = !playing; show(); schedule(); });
+  root.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; startY = e.touches[0].clientY; }, { passive: true });
+  root.addEventListener('touchend', function (e) {
+    if (startX === null) return;
+    var x = e.changedTouches[0].clientX - startX, y = e.changedTouches[0].clientY - startY;
+    startX = null;
+    if (Math.abs(x) > 40 && Math.abs(x) > Math.abs(y)) go(current + (x < 0 ? 1 : -1));
+  }, { passive: true });
+  document.addEventListener('visibilitychange', schedule);
+  root.querySelector('.intro-controls').hidden = false;
   show();
-  if (wants) start();
+  schedule();
 })();
