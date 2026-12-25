@@ -493,6 +493,7 @@ p { margin: 0 0 1.1em; }
 .footer-nav li { margin-bottom: 10px; break-inside: avoid; }
 .footer-bottom { border-top: 1px solid #DDD0EA; padding: 20px 0; font-size: .85rem; }
 .footer-bottom p { margin: 0; }
+.footer-bottom a { text-decoration: underline; }
 .footer-bottom .disclaimer { margin-bottom: 6px; }
 
 /* ---------- Μικρότερες οθόνες υπολογιστή ---------- */

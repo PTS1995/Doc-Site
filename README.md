@@ -19,6 +19,7 @@
 | Χρήσιμα → Οδηγίες χειρουργείου | `odigies-xeirourgeiou.html` |
 | Χρήσιμα → Υπολογιστής κύκλου | `ypologistis-kyklou.html` (λογική: `calculator.js`) |
 | Επικοινωνία | `epikoinonia.html` |
+| Υποσέλιδο → Πολιτική απορρήτου | `politiki-aporritou.html` |
 
 Κείμενα: «ΚΕΙΜΕΝΑ ΠΡΟΣΩΠΙΚΗΣ ΙΑΤΡΙΚΗΣ ΙΣΤΟΣΕΛΙΔΑΣ» (νέα έκδοση).
 
