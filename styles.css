@@ -420,6 +420,21 @@ p { margin: 0 0 1.1em; }
 .calc-teaser .btn { flex: none; }
 .section-teaser { padding-top: 0; }
 
+/* ---------- Φόρμα επικοινωνίας ---------- */
+.contact-form { display: grid; gap: 20px; align-content: start; padding: 40px; border: 1px solid var(--line); border-radius: var(--radius-lg); background: #fff; box-shadow: var(--shadow); }
+.contact-form h2 { margin: 0; }
+.contact-form .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.field textarea { display: block; width: 100%; min-height: 120px; padding: 12px 14px; border: 1.5px solid #9A8DAA; border-radius: 10px; background: #fff; color: var(--ink); font: 400 1rem/1.5 var(--font-sans); resize: vertical; }
+.field .optional { font-weight: 400; color: var(--muted); }
+.contact-form .btn:disabled { opacity: .6; cursor: default; }
+.form-note { margin: 0; font-size: .88rem; line-height: 1.55; color: var(--muted); }
+.form-status { margin: 0; padding: 14px 18px; border-radius: 10px; font-weight: 500; background: var(--brand-soft); color: var(--brand-ink); }
+.form-status.is-ok { background: #E7F3EA; color: #1F5130; }
+.form-status.is-error { background: #FDEFF2; color: #A32741; }
+.map-head { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 28px; }
+.map-head h2 { margin: 0 0 4px; }
+.map-head p { margin: 0; color: var(--muted); }
+
 /* ---------- Οδηγίες χειρουργείου ---------- */
 .topic-intro .callout { margin: 0 0 1.1em; }
 .topic-intro .btn { margin-bottom: 32px; }
@@ -552,6 +567,9 @@ p { margin: 0 0 1.1em; }
   .topic { grid-template-columns: 1fr; gap: 14px; padding: 36px 0; }
   .pub { grid-template-columns: 1fr; gap: 10px; padding: 36px 0; }
   .contact-card { padding: 28px 24px; }
+  .contact-form { padding: 28px 22px; }
+  .contact-form .field-row { grid-template-columns: 1fr; }
+  .map-head { flex-direction: column; align-items: stretch; }
   .map, .map iframe { min-height: 320px; }
   .cta-band { padding: 56px 0; }
   .btn-row .btn, .cta-band-actions .btn { width: 100%; }
