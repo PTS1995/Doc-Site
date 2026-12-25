@@ -605,5 +605,6 @@ p { margin: 0 0 1.1em; }
 @media (max-width: 767px) {
   .intro { padding: 0; }
   .intro-frame { aspect-ratio: 6 / 7; max-height: 72vh; width: 100%; border-radius: 0; }
+  .intro-toggle { left: auto; right: 12px; top: 12px; bottom: auto; }
 }
 @media print { .intro { display: none; } }
