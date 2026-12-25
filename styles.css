@@ -119,7 +119,7 @@ p { margin: 0 0 1.1em; }
 }
 .header-top { display: flex; align-items: center; justify-content: space-between; gap: 18px; height: 92px; }
 .btn-header { white-space: nowrap; }
-.brand { display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--ink); min-width: 0; }
+.brand { display: flex; align-items: center; gap: 26px; text-decoration: none; color: var(--ink); min-width: 0; }
 .brand-logo { flex: none; width: 56px; height: 74px; color: var(--gold); }
 .brand-word { flex: none; width: auto; height: 46px; max-width: none; transform: translateY(-4px); }  /* περίπου 62% του λογότυπου */
 .header-actions { display: flex; align-items: center; gap: 18px; }
@@ -484,7 +484,7 @@ p { margin: 0 0 1.1em; }
 .footer-name { font: 500 1.3rem/1.3 var(--font-serif); color: var(--brand-ink); margin-bottom: 4px; }
 .footer-role { margin-bottom: 16px; }
 .footer-latin { margin: 0 0 4px; font-size: .9rem; letter-spacing: .02em; }
-.footer-lockup { display: flex; align-items: center; gap: 11px; margin-bottom: 18px; }
+.footer-lockup { display: flex; align-items: center; gap: 20px; margin-bottom: 18px; }
 .footer-logo { display: block; width: 44px; height: 58px; flex: none; color: var(--gold); }
 .footer-word { width: auto; height: 36px; max-width: none; transform: translateY(-3px); }
 .footer-contact { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
@@ -552,7 +552,7 @@ p { margin: 0 0 1.1em; }
   .container { padding: 0 20px; }
   .header-top { height: 76px; gap: 12px; }
   .btn-header { display: none; }
-  .brand { gap: 10px; }
+  .brand { gap: 19px; }
   .brand-logo { width: 44px; height: 58px; }
   .brand-word { height: 37px; transform: translateY(-3px); }
   .header-phone { display: none; }
