@@ -362,6 +362,64 @@ p { margin: 0 0 1.1em; }
 
 .notfound { min-height: 50vh; }
 
+/* ---------- Υπολογιστής κύκλου ---------- */
+[hidden] { display: none !important; }
+.calc-layout { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 40px; align-items: start; }
+.calc-form, .calc-results, .calc-empty { border-radius: var(--radius-lg); padding: 32px; }
+.calc-form { background: var(--brand-tint); border: 1px solid var(--line); display: grid; gap: 22px; }
+.calc-modes { border: 0; margin: 0; padding: 0; display: grid; gap: 10px; }
+.calc-modes legend, .field label { padding: 0; margin-bottom: 8px; font-size: .95rem; font-weight: 600; color: var(--brand-ink); }
+.calc-modes label { display: flex; gap: 12px; align-items: center; min-height: 48px; padding: 10px 16px; border: 1.5px solid var(--line); border-radius: 10px; background: #fff; cursor: pointer; font-weight: 500; line-height: 1.35; }
+.calc-modes label:has(:checked) { border-color: var(--brand); background: var(--brand-soft); }
+.calc-modes label:has(:focus-visible) { outline: 3px solid var(--gold); outline-offset: 2px; }
+.calc-modes input { width: 18px; height: 18px; margin: 0; flex: none; accent-color: var(--brand); outline: none; }
+.field label { display: block; }
+.field input, .field select { display: block; width: 100%; min-width: 0; height: 50px; padding: 0 14px; border: 1.5px solid #9A8DAA; border-radius: 10px; background: #fff; color: var(--ink); font: 500 1rem/1.2 var(--font-sans); }
+.field [aria-invalid="true"] { border-color: #B3324B; }
+.field-help, .calc-privacy { margin: 8px 0 0; font-size: .86rem; line-height: 1.5; color: var(--muted); }
+.calc-privacy { margin: 0; }
+.field-error { margin: 8px 0 0; font-size: .92rem; font-weight: 500; color: #A32741; }
+.calc-empty { margin: 0; border: 1.5px dashed #D3C5E2; color: var(--muted); text-align: center; padding: 72px 32px; }
+.calc-results { border: 1px solid var(--line); box-shadow: var(--shadow); background: #fff; }
+.result-label { margin: 0 0 4px; font-weight: 600; color: var(--brand); }
+.result-main { margin: 0 0 8px; font: 500 clamp(1.5rem, 3vw, 2.1rem)/1.25 var(--font-serif); color: var(--brand-ink); }
+.result-note { margin: 0 0 18px; color: var(--muted); }
+.result-list { margin: 16px 0 0; }
+.result-list div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 20px; padding: 12px 0; border-top: 1px solid var(--line); }
+.result-list dt { color: var(--muted); }
+.result-list dd { margin: 0; font-weight: 600; color: var(--brand-ink); }
+.calc-results .callout { margin: 12px 0 0; font-size: .94rem; }
+.progress { height: 10px; border-radius: 99px; background: var(--brand-soft); overflow: hidden; }
+.progress span { display: block; height: 100%; border-radius: 99px; background: var(--button); }
+.calendar { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line); }
+.cal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.cal-head h2 { margin: 0; font-size: 1.2rem; }
+.cal-head button { width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--brand-dark); font-size: 1.5rem; line-height: 1; cursor: pointer; }
+.cal-head button:hover:not(:disabled) { background: var(--brand-soft); }
+.cal-head button:disabled { opacity: .35; cursor: default; }
+.calendar table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.calendar th { padding: 6px 0; font-size: .82rem; font-weight: 600; color: var(--muted); }
+.calendar abbr { text-decoration: none; }
+.calendar td { padding: 3px 0; text-align: center; }
+.cal-day { position: relative; display: inline-grid; place-items: center; width: 40px; height: 40px; max-width: 100%; border-radius: 50%; font-size: .95rem; }
+.cal-day.is-period { background: #F3C9D3; color: #5C1F30; }
+.cal-day.is-fertile { background: var(--button); color: #33283F; }
+.cal-day.is-ovulation { background: var(--brand-dark); color: #fff; font-weight: 600; }
+.cal-day.is-today { box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--gold); }
+.cal-legend { list-style: none; margin: 18px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: .88rem; color: var(--muted); }
+.cal-legend li { display: flex; align-items: center; gap: 10px; }
+.cal-legend .cal-day { width: 16px; height: 16px; }
+.calc-info { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+.calc-info h2 { font-size: 1.5rem; }
+.calc-info p:last-child { margin-bottom: 0; }
+
+/* Προτροπή προς τον υπολογιστή από άλλες σελίδες */
+.calc-teaser { display: flex; align-items: center; justify-content: space-between; gap: 32px; padding: 32px 36px; border-radius: var(--radius-lg); background: var(--brand-tint); border: 1px solid var(--line); }
+.calc-teaser h2 { margin: 0 0 6px; font-size: 1.5rem; }
+.calc-teaser p { margin: 0; color: var(--muted); max-width: 620px; }
+.calc-teaser .btn { flex: none; }
+.section-teaser { padding-top: 0; }
+
 /* ---------- Υποσέλιδο ---------- */
 .site-footer { background: var(--brand-tint); color: var(--muted); font-size: .95rem; padding-top: 64px; }
 .site-footer a { color: var(--ink); text-decoration: none; }
@@ -394,6 +452,7 @@ p { margin: 0 0 1.1em; }
 /* ---------- Tablet ---------- */
 @media (max-width: 1023px) {
   .research-layout, .office-layout { grid-template-columns: 1fr; gap: 40px; }
+  .calc-layout, .calc-info { grid-template-columns: 1fr; gap: 32px; }
   .sub-toggle { width: 100%; padding: 14px 0; margin: 0; border-bottom: 1px solid var(--line); cursor: default; font-size: 1rem; color: var(--muted); }
   .sub-toggle.is-current { border-bottom-color: var(--line); }
   .sub-toggle svg { display: none; }
@@ -455,6 +514,9 @@ p { margin: 0 0 1.1em; }
   .map, .map iframe { min-height: 320px; }
   .cta-band { padding: 56px 0; }
   .btn-row .btn, .cta-band-actions .btn { width: 100%; }
+  .calc-form, .calc-results { padding: 24px 20px; }
+  .calc-empty { padding: 40px 24px; }
+  .calc-teaser { flex-direction: column; align-items: stretch; gap: 20px; padding: 26px 22px; }
   .footer-grid { grid-template-columns: 1fr; gap: 32px; }
 
   /* Το «Κλείστε ραντεβού» μένει πάντα ορατό στο κινητό */

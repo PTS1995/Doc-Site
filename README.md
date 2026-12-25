@@ -16,6 +16,7 @@
 | Τομείς → Μαιευτική | `maieftiki.html` |
 | Επιστημονικό έργο | `epistimoniko-ergo.html` |
 | Το ιατρείο | `to-iatreio.html` |
+| Υπολογιστής κύκλου | `ypologistis-kyklou.html` (λογική: `calculator.js`) |
 | Επικοινωνία | `epikoinonia.html` |
 
 Κείμενα: «ΚΕΙΜΕΝΑ ΠΡΟΣΩΠΙΚΗΣ ΙΑΤΡΙΚΗΣ ΙΣΤΟΣΕΛΙΔΑΣ» (νέα έκδοση).
