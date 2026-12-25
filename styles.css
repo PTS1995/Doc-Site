@@ -201,7 +201,7 @@ p { margin: 0 0 1.1em; }
 
 /* Φωτογραφία ιατρού (ή μονόγραμμα όσο δεν υπάρχει φωτογραφία) */
 .portrait {
-  position: relative; margin: 0; aspect-ratio: 4 / 5; overflow: hidden;
+  position: relative; margin: 0; aspect-ratio: 10 / 11; overflow: hidden;
   border-radius: var(--radius-lg);
   background: radial-gradient(120% 90% at 20% 10%, #fff 0%, var(--brand-soft) 55%, #E2D6F0 100%);
   box-shadow: var(--shadow);
