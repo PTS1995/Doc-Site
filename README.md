@@ -44,7 +44,7 @@ Cloudflare Web Analytics, στο τέλος κάθε σελίδας (πριν τ
   για χρήση και εκτός ιστοσελίδας (εκτυπώσεις, social media).
 - `images/logo-defemina.svg` — το λογότυπο μαζί με τα γράμματα «defemina».
 - `images/defemina.svg` — μόνο τα γράμματα (κεφαλίδα και υποσέλιδο).
-- `images/iatreio-grafeio.jpg`, `iatreio-exetastirio.jpg`, `cheirourgeio.jpg` (και `cheirourgeio-kinito.jpg` για κινητό) — το καρουζέλ της Αρχικής.
+- `images/iatreio-grafeio.jpg`, `iatreio-exetastirio.jpg`, `cheirourgeio.jpg` και `ypericho-kyisis.jpg` (με `-kinito` για κινητό) — το καρουζέλ της Αρχικής.
 - `favicon.svg` — το εικονίδιο της καρτέλας του browser.
 
 ## Πριν από τη δημοσίευση
