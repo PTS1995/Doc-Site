@@ -3,23 +3,23 @@
    Χρώματα & βασικές ρυθμίσεις: αλλάξτε τις τιμές στο :root
    ========================================================= */
 :root {
-  --brand: #1F585C;          /* βασικό χρώμα (από το έγγραφο κειμένων) */
-  --brand-dark: #163F42;
-  --brand-ink: #0F2E30;      /* τίτλοι, υποσέλιδο */
-  --brand-soft: #E3EDEC;
-  --brand-tint: #F1F6F5;
-  --sand: #F7F4EE;           /* απαλό φόντο ενοτήτων */
-  --ink: #1B2627;            /* κείμενο */
-  --muted: #566566;          /* δευτερεύον κείμενο */
-  --line: #E2DED6;
+  --brand: #79619A;          /* βασικό χρώμα: απαλό λιλά (κουμπιά, σύνδεσμοι) */
+  --brand-dark: #644D82;
+  --brand-ink: #41354F;      /* τίτλοι */
+  --brand-soft: #E6DBF1;     /* ανοιχτές λιλά επιφάνειες */
+  --brand-tint: #F6F1FB;
+  --sand: #FAF7F4;           /* απαλό φόντο ενοτήτων */
+  --ink: #2E2836;            /* κείμενο */
+  --muted: #645B70;          /* δευτερεύον κείμενο */
+  --line: #E7E0EC;
   --gold: #BF9352;           /* χρυσό του λογότυπου */
   --gold-light: #D9BC8F;
   --white: #FFFFFF;
 
   --radius: 14px;
   --radius-lg: 22px;
-  --shadow-sm: 0 1px 2px rgba(15, 46, 48, .06), 0 2px 8px rgba(15, 46, 48, .05);
-  --shadow: 0 14px 36px rgba(15, 46, 48, .10);
+  --shadow-sm: 0 1px 2px rgba(65, 53, 79, .06), 0 2px 8px rgba(65, 53, 79, .05);
+  --shadow: 0 14px 36px rgba(65, 53, 79, .10);
 
   --font-serif: "Noto Serif", Georgia, "Times New Roman", serif;
   --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -85,13 +85,13 @@ p { margin: 0 0 1.1em; }
 }
 .btn svg { width: 18px; height: 18px; flex: none; }
 .btn-primary { background: var(--brand); color: #fff; }
-.btn-primary:hover { background: var(--brand-dark); color: #fff; transform: translateY(-1px); box-shadow: 0 8px 20px rgba(31, 88, 92, .25); }
+.btn-primary:hover { background: var(--brand-dark); color: #fff; transform: translateY(-1px); box-shadow: 0 8px 20px rgba(121, 97, 154, .25); }
 .btn-outline { border-color: var(--brand); color: var(--brand); background: transparent; }
 .btn-outline:hover { background: var(--brand-tint); color: var(--brand-dark); }
-.btn-light { background: #fff; color: var(--brand-ink); }
-.btn-light:hover { background: var(--sand); color: var(--brand-ink); transform: translateY(-1px); }
-.btn-outline-light { border-color: rgba(255, 255, 255, .55); color: #fff; }
-.btn-outline-light:hover { background: rgba(255, 255, 255, .1); border-color: #fff; color: #fff; }
+.btn-light { background: var(--brand); color: #fff; }
+.btn-light:hover { background: var(--brand-dark); color: #fff; transform: translateY(-1px); }
+.btn-outline-light { border-color: var(--brand); color: var(--brand-dark); background: rgba(255, 255, 255, .5); }
+.btn-outline-light:hover { background: #fff; border-color: var(--brand-dark); color: var(--brand-dark); }
 .btn-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 
 .link-arrow { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; text-decoration: none; color: var(--brand); }
@@ -186,7 +186,7 @@ p { margin: 0 0 1.1em; }
 /* ---------- Αρχική: hero ---------- */
 .hero {
   background:
-    radial-gradient(900px 480px at 85% 0%, rgba(31, 88, 92, .08), transparent 70%),
+    radial-gradient(900px 480px at 85% 0%, rgba(121, 97, 154, .08), transparent 70%),
     linear-gradient(180deg, var(--brand-tint) 0%, #fff 100%);
   padding: 72px 0 88px;
 }
@@ -201,7 +201,7 @@ p { margin: 0 0 1.1em; }
 .portrait {
   position: relative; margin: 0; aspect-ratio: 4 / 5; overflow: hidden;
   border-radius: var(--radius-lg);
-  background: radial-gradient(120% 90% at 20% 10%, #fff 0%, var(--brand-soft) 55%, #CFE0DE 100%);
+  background: radial-gradient(120% 90% at 20% 10%, #fff 0%, var(--brand-soft) 55%, #D8C8E8 100%);
   box-shadow: var(--shadow);
 }
 .portrait-logo {
@@ -238,30 +238,28 @@ p { margin: 0 0 1.1em; }
 .concern:hover { border-color: var(--brand); box-shadow: var(--shadow); transform: translateY(-3px); color: var(--ink); }
 .concern h3 { margin: 6px 0 0; font-size: 1.2rem; color: var(--brand-ink); }
 .concern p { margin: 0; color: var(--muted); flex: 1; }
-.concern-cta { background: var(--brand); border-color: var(--brand); color: #fff; }
-.concern-cta h3, .concern-cta .link-arrow { color: #fff; }
-.concern-cta p { color: rgba(255, 255, 255, .85); }
-.concern-cta .icon-badge { background: rgba(255, 255, 255, .14); color: #fff; }
-.concern-cta:hover { color: #fff; border-color: var(--brand-dark); background: var(--brand-dark); }
+.concern-cta { background: var(--brand-soft); border-color: #D8C8E8; }
+.concern-cta .link-arrow { color: var(--brand-dark); }
+.concern-cta p { color: #5A5066; }
+.concern-cta .icon-badge { background: #fff; }
 
 .split { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 64px; align-items: start; }
 .split-body .lead { color: var(--ink); }
 
 /* ---------- Μπάντα επικοινωνίας ---------- */
 .cta-band {
-  position: relative; overflow: hidden; padding: 72px 0; color: #fff;
-  background: radial-gradient(700px 360px at 100% 0%, rgba(255, 255, 255, .08), transparent 70%), var(--brand);
+  position: relative; overflow: hidden; padding: 72px 0;
+  background: radial-gradient(700px 360px at 100% 0%, rgba(255, 255, 255, .55), transparent 70%), var(--brand-soft);
 }
 .cta-band-inner { display: grid; grid-template-columns: minmax(0, 1.3fr) auto; gap: 40px; align-items: center; }
-.cta-band h2 { color: #fff; }
-.cta-band p { margin: 0; max-width: 620px; color: rgba(255, 255, 255, .85); }
+.cta-band p { margin: 0; max-width: 620px; color: #5A5066; }
 .cta-band-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
 /* ---------- Εσωτερικές σελίδες ---------- */
 .page-hero {
   padding: 52px 0 64px; border-bottom: 1px solid var(--line);
   background:
-    radial-gradient(800px 380px at 90% 0%, rgba(31, 88, 92, .07), transparent 70%),
+    radial-gradient(800px 380px at 90% 0%, rgba(121, 97, 154, .07), transparent 70%),
     linear-gradient(180deg, var(--brand-tint), #fff);
 }
 .page-hero h1 { max-width: 860px; }
@@ -275,7 +273,7 @@ p { margin: 0 0 1.1em; }
 .prose-block h2 { font-size: clamp(1.4rem, 2.3vw, 1.8rem); }
 .h1-sub, .h2-sub { font-family: var(--font-sans); font-size: .42em; font-weight: 500; letter-spacing: .02em; color: var(--muted); vertical-align: middle; white-space: nowrap; }
 .h2-sub { font-size: .55em; }
-.hero-focus { font-size: .95rem; font-weight: 600; color: var(--gold); letter-spacing: .01em; margin-bottom: 18px; }
+.hero-focus { font-size: .95rem; font-weight: 600; color: #84632A; letter-spacing: .01em; margin-bottom: 18px; }
 .prose .lead { color: var(--ink); }
 
 /* Ο ιατρός */
@@ -363,23 +361,23 @@ p { margin: 0 0 1.1em; }
 .notfound { min-height: 50vh; }
 
 /* ---------- Υποσέλιδο ---------- */
-.site-footer { background: var(--brand-ink); color: rgba(255, 255, 255, .75); font-size: .95rem; padding-top: 64px; }
-.site-footer a { color: rgba(255, 255, 255, .85); text-decoration: none; }
-.site-footer a:hover { color: #fff; text-decoration: underline; }
-.site-footer .btn-light, .site-footer .btn-light:hover { color: var(--brand-ink); text-decoration: none; }
+.site-footer { background: var(--brand-tint); color: var(--muted); font-size: .95rem; padding-top: 64px; }
+.site-footer a { color: var(--ink); text-decoration: none; }
+.site-footer a:hover { color: var(--brand-dark); text-decoration: underline; }
+.site-footer .btn-light, .site-footer .btn-light:hover { color: #fff; text-decoration: none; }
 .footer-grid { display: grid; grid-template-columns: 1fr 1.35fr auto; gap: 48px; padding-bottom: 48px; }
-.footer-name { font: 500 1.3rem/1.3 var(--font-serif); color: #fff; margin-bottom: 4px; }
+.footer-name { font: 500 1.3rem/1.3 var(--font-serif); color: var(--brand-ink); margin-bottom: 4px; }
 .footer-role { margin-bottom: 16px; }
-.footer-latin { margin: 0 0 4px; font-size: .9rem; letter-spacing: .02em; color: rgba(255, 255, 255, .6); }
-.footer-logo { display: block; width: 44px; height: 58px; margin-bottom: 18px; color: var(--gold-light); }
+.footer-latin { margin: 0 0 4px; font-size: .9rem; letter-spacing: .02em; }
+.footer-logo { display: block; width: 44px; height: 58px; margin-bottom: 18px; color: var(--gold); }
 .footer-contact { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .footer-contact a { display: inline-flex; align-items: flex-start; gap: 10px; }
-.footer-contact svg { width: 17px; height: 17px; flex: none; margin-top: 4px; color: var(--gold-light); }
+.footer-contact svg { width: 17px; height: 17px; flex: none; margin-top: 4px; color: var(--brand); }
 .footer-nav ul { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 32px; }
 .footer-nav li { margin-bottom: 10px; break-inside: avoid; }
-.footer-bottom { border-top: 1px solid rgba(255, 255, 255, .12); padding: 20px 0; font-size: .85rem; color: rgba(255, 255, 255, .55); }
+.footer-bottom { border-top: 1px solid #DDD0EA; padding: 20px 0; font-size: .85rem; }
 .footer-bottom p { margin: 0; }
-.footer-bottom .disclaimer { margin-bottom: 6px; color: rgba(255, 255, 255, .7); }
+.footer-bottom .disclaimer { margin-bottom: 6px; }
 
 /* ---------- Μικρότερες οθόνες υπολογιστή ---------- */
 @media (max-width: 1199px) {
@@ -463,7 +461,7 @@ p { margin: 0 0 1.1em; }
     padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
     background: rgba(255, 255, 255, .97);
     border-top: 1px solid var(--line);
-    box-shadow: 0 -6px 20px rgba(15, 46, 48, .08);
+    box-shadow: 0 -6px 20px rgba(65, 53, 79, .08);
   }
   .mobile-cta .btn { flex: 1; }
   .mobile-cta .btn-call { flex: 0 0 auto; padding: 12px 18px; background: #fff; }
