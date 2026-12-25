@@ -42,3 +42,39 @@
   var year = String(new Date().getFullYear());
   document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = year; });
 })();
+
+/* Εισαγωγικό βίντεο: άλλο αρχείο σε κινητό, κουμπί παύσης, χωρίς αυτόματη
+   αναπαραγωγή όταν ο επισκέπτης έχει ζητήσει λιγότερη κίνηση. */
+(function () {
+  var video = document.querySelector('.intro video');
+  if (!video) return;
+  var button = document.querySelector('.intro-toggle');
+  var narrow = window.matchMedia('(max-width: 767px)');
+  var saver = navigator.connection && navigator.connection.saveData;
+  var wants = !saver && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function show() {
+    button.classList.toggle('is-paused', video.paused);
+    button.setAttribute('aria-label', video.paused ? 'Αναπαραγωγή βίντεο' : 'Παύση βίντεο');
+  }
+  function start() {
+    if (!video.getAttribute('src')) video.src = narrow.matches ? video.dataset.narrow : video.dataset.wide;
+    var p = video.play();
+    if (p) p.catch(show);
+  }
+  video.muted = true;
+  video.addEventListener('play', show);
+  video.addEventListener('pause', show);
+  button.addEventListener('click', function () {
+    wants = video.paused;
+    if (wants) start(); else video.pause();
+  });
+  if (narrow.addEventListener) narrow.addEventListener('change', function () {
+    video.removeAttribute('src');
+    video.load();
+    if (wants) start(); else show();
+  });
+  button.hidden = false;
+  show();
+  if (wants) start();
+})();
