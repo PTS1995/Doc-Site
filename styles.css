@@ -192,12 +192,12 @@ p { margin: 0 0 1.1em; }
     linear-gradient(180deg, var(--brand-tint) 0%, #fff 100%);
   padding: 72px 0 88px;
 }
-.hero-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 64px; align-items: center; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); gap: 56px; align-items: center; }
 .hero h1 { margin-bottom: .2em; }
 .hero-role { font-size: 1.15rem; font-weight: 600; color: var(--brand); margin-bottom: 16px; }
 .hero-degrees { display: block; margin-top: 2px; font-size: .95rem; font-weight: 500; letter-spacing: .02em; color: var(--muted); }
 .hero-affil { font-size: .98rem; line-height: 1.6; color: var(--muted); padding-left: 16px; border-left: 2px solid var(--gold); margin-bottom: 24px; max-width: 560px; }
-.hero-media .portrait { max-width: 440px; margin-left: auto; }
+.hero-media .portrait { max-width: 500px; margin-left: auto; }
 
 /* Φωτογραφία ιατρού (ή μονόγραμμα όσο δεν υπάρχει φωτογραφία) */
 .portrait {
