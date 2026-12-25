@@ -420,6 +420,47 @@ p { margin: 0 0 1.1em; }
 .calc-teaser .btn { flex: none; }
 .section-teaser { padding-top: 0; }
 
+/* ---------- Οδηγίες χειρουργείου ---------- */
+.topic-intro .callout { margin: 0 0 1.1em; }
+.topic-intro .btn { margin-bottom: 32px; }
+.guide { list-style: none; margin: 0; padding: 0; }
+.guide li { padding: 14px 0; border-top: 1px solid var(--line); max-width: 68ch; }
+.guide li:first-child { border-top: 0; padding-top: 4px; }
+.guide li > strong { display: block; margin-bottom: 2px; color: var(--brand-dark); }
+.icon-badge.icon-alert { background: #FBE4E8; color: #A32741; }
+.warn { padding: 22px 26px; border-radius: var(--radius); background: #FBF6EC; border: 1px solid #EBDDBF; }
+.warn + .warn { margin-top: 16px; }
+.warn-urgent { background: #FDEFF2; border-color: #F0C6CF; }
+.warn-urgent h3 { color: #A32741; }
+.warn h3 { margin-bottom: 8px; }
+.warn ul, .sources ul { margin: 0; padding-left: 20px; }
+.warn li { margin-bottom: 6px; }
+.warn p { margin: 12px 0 0; }
+.sources { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--line); font-size: .93rem; color: var(--muted); }
+.sources h2 { font-size: 1.2rem; }
+.sources li { margin-bottom: 6px; }
+.sources p { margin: 14px 0 0; }
+
+.print-only { display: none; }
+@media print {
+  .site-header, .site-footer, .mobile-cta, .cta-band, .toc, .breadcrumb, .skip-link, #print-guide { display: none !important; }
+  .page-hero, .section { padding: 12px 0; background: none; border: 0; }
+  .topic-layout { display: block; }
+  .topic, .topic:last-child { display: block; padding: 12px 0; }
+  .topic .icon-badge { display: none; }
+  .topic h2, .guide li > strong { break-after: avoid; }
+  .topic h2 { font-size: 14pt; margin: 0 0 4px; }
+  .guide li { padding: 5px 0; max-width: none; }
+  .guide li, .warn { break-inside: avoid; }
+  .topic-intro p { max-width: none; }
+  .warn { padding: 10px 16px; }
+  .page-hero h1 { font-size: 20pt; margin-bottom: 4px; }
+  .page-hero .lead { font-size: 10.5pt; }
+  .sources { margin-top: 12px; padding-top: 10px; }
+  .print-only { display: block !important; margin: 0 0 6px; font-weight: 600; }
+  html body { font-size: 10pt; line-height: 1.45; padding: 0; }
+}
+
 /* ---------- Υποσέλιδο ---------- */
 .site-footer { background: var(--brand-tint); color: var(--muted); font-size: .95rem; padding-top: 64px; }
 .site-footer a { color: var(--ink); text-decoration: none; }
@@ -463,7 +504,7 @@ p { margin: 0 0 1.1em; }
   .header-address { display: none; }
   .nav-toggle { display: inline-flex; }
   .site-nav { display: none; }
-  .site-nav.is-open { display: block; }
+  .site-nav.is-open { display: block; max-height: calc(100vh - 93px); max-height: calc(100dvh - 93px); overflow-y: auto; }
   .site-nav ul { flex-direction: column; gap: 0; padding: 4px 0 12px; }
   .site-nav a { padding: 14px 0; margin: 0; font-size: 1rem; border-bottom: 1px solid var(--line); }
   .site-nav li:last-child a { border-bottom: 0; }
@@ -528,6 +569,7 @@ p { margin: 0 0 1.1em; }
     box-shadow: 0 -6px 20px rgba(65, 53, 79, .08);
   }
   .mobile-cta .btn { flex: 1; }
+  .site-nav.is-open { max-height: calc(100vh - 77px); max-height: calc(100dvh - 77px); }
   .mobile-cta .btn-call { flex: 0 0 auto; padding: 12px 18px; background: #fff; }
   body.has-mobile-cta { padding-bottom: 76px; }
 }

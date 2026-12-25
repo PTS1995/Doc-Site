@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Noto+Serif:wght@400;500;600&amp;display=swap">
-  <link rel="stylesheet" href="styles.css?v=5f9db078">
+  <link rel="stylesheet" href="styles.css?v=b70120bc">
 </head>
 <body class="has-mobile-cta">
   <a class="skip-link" href="#main">Μετάβαση στο περιεχόμενο</a>
@@ -59,7 +59,13 @@
           </li>
           <li><a href="epistimoniko-ergo.html">Επιστημονικό έργο</a></li>
           <li><a href="to-iatreio.html">Το ιατρείο</a></li>
-          <li><a href="ypologistis-kyklou.html">Υπολογιστής κύκλου</a></li>
+          <li class="has-sub">
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-useful">Χρήσιμα<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <ul class="sub" id="sub-useful">
+              <li><a href="odigies-xeirourgeiou.html">Οδηγίες πριν και μετά το χειρουργείο</a></li>
+              <li><a href="ypologistis-kyklou.html">Υπολογιστής κύκλου και τοκετού</a></li>
+            </ul>
+          </li>
           <li><a href="epikoinonia.html">Επικοινωνία</a></li>
         </ul>
       </div>
@@ -146,6 +152,18 @@
       </div>
     </section>
 
+    <section class="section section-teaser">
+      <div class="container">
+        <div class="calc-teaser">
+          <div>
+            <h2>Πριν και μετά το χειρουργείο</h2>
+            <p>Οδηγίες προετοιμασίας και ανάρρωσης, με βάση τα ERAS και NICE.</p>
+          </div>
+          <a class="btn btn-primary" href="odigies-xeirourgeiou.html">Δείτε τις οδηγίες</a>
+        </div>
+      </div>
+    </section>
+
     <section class="cta-band" aria-labelledby="cta-title">
       <div class="container cta-band-inner">
         <div>
@@ -182,6 +200,7 @@
             <li><a href="maieftiki.html">Μαιευτική</a></li>
             <li><a href="epistimoniko-ergo.html">Επιστημονικό έργο</a></li>
             <li><a href="to-iatreio.html">Το ιατρείο</a></li>
+            <li><a href="odigies-xeirourgeiou.html">Οδηγίες χειρουργείου</a></li>
             <li><a href="ypologistis-kyklou.html">Υπολογιστής κύκλου</a></li>
             <li><a href="epikoinonia.html">Επικοινωνία</a></li>
         </ul>
@@ -203,6 +222,6 @@
     <a class="btn btn-primary" href="epikoinonia.html">Κλείστε ραντεβού</a>
   </div>
 
-  <script src="main.js?v=c68f3301" defer></script>
+  <script src="main.js?v=60e684b3" defer></script>
 </body>
 </html>

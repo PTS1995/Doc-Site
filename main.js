@@ -34,6 +34,10 @@
     });
   });
 
+  // Εκτύπωση οδηγιών χειρουργείου
+  var printBtn = document.getElementById('print-guide');
+  if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
+
   // Τρέχον έτος στο υποσέλιδο
   var year = String(new Date().getFullYear());
   document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = year; });
