@@ -49,7 +49,7 @@ img { max-width: 100%; display: block; }
 a { color: var(--brand); text-underline-offset: 3px; }
 a:hover { color: var(--brand-dark); }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
-[id] { scroll-margin-top: 150px; }
+[id] { scroll-margin-top: 112px; }
 
 h1, h2, h3 { margin: 0 0 .5em; color: var(--brand-ink); font-weight: 500; line-height: 1.2; }
 h1, h2 { font-family: var(--font-serif); letter-spacing: -.01em; }
@@ -118,17 +118,10 @@ p { margin: 0 0 1.1em; }
   border-bottom: 1px solid var(--line);
 }
 .header-top { display: flex; align-items: center; justify-content: space-between; gap: 18px; height: 92px; }
-.btn-header { white-space: nowrap; }
 .brand { display: flex; align-items: flex-end; text-decoration: none; color: var(--ink); min-width: 0; }
 .brand-logo { flex: none; width: 56px; height: 74px; color: var(--gold); }
 .brand-word { flex: none; width: auto; height: 40px; max-width: none; margin: 0 0 -1px -16px; }  /* κάτω από την καμπύλη, δίπλα στο κοτσάνι */
 .header-actions { display: flex; align-items: center; gap: 18px; }
-.header-address { display: inline-flex; align-items: center; gap: 8px; font-size: .9rem; color: var(--muted); text-decoration: none; white-space: nowrap; }
-.header-phone { display: inline-flex; align-items: center; gap: 8px; font-size: .95rem; font-weight: 600; color: var(--brand-ink); text-decoration: none; white-space: nowrap; }
-.header-phone svg { width: 16px; height: 16px; color: var(--brand); }
-.header-phone:hover { color: var(--brand); }
-.header-address svg { width: 16px; height: 16px; color: var(--brand); }
-.header-address:hover { color: var(--brand); }
 
 .site-nav { border-top: 1px solid var(--line); }
 .site-nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: clamp(18px, 2.4vw, 34px); }
@@ -288,7 +281,7 @@ p { margin: 0 0 1.1em; }
 
 /* Θεματικές σελίδες (Γυναικολογία, Ογκολογία) */
 .topic-layout { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 72px; align-items: start; }
-.toc { position: sticky; top: 150px; }
+.toc { position: sticky; top: 116px; }
 .toc-title { font-size: .8rem; font-weight: 600; letter-spacing: .02em; color: var(--muted); margin-bottom: 12px; }
 .toc ul { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--line); }
 .toc a {
@@ -498,9 +491,6 @@ p { margin: 0 0 1.1em; }
 .footer-bottom .disclaimer { margin-bottom: 6px; }
 
 /* ---------- Μικρότερες οθόνες υπολογιστή ---------- */
-@media (max-width: 1199px) {
-  .header-address { display: none; }
-}
 @media (min-width: 1024px) and (max-width: 1199px) {
   .credentials-grid { grid-template-columns: repeat(2, 1fr); }
   .credential:nth-child(odd) { padding-left: 0; border-left: 0; }
@@ -518,7 +508,6 @@ p { margin: 0 0 1.1em; }
   .site-nav .sub a { padding: 12px 0; border-bottom: 1px solid var(--line); border-radius: 0; }
   .site-nav .sub a:hover, .site-nav .sub a[aria-current="page"] { background: none; }
   [id] { scroll-margin-top: 96px; }
-  .header-address { display: none; }
   .nav-toggle { display: inline-flex; }
   .site-nav { display: none; }
   .site-nav.is-open { display: block; max-height: calc(100vh - 93px); max-height: calc(100dvh - 93px); overflow-y: auto; }
@@ -551,10 +540,8 @@ p { margin: 0 0 1.1em; }
   body { font-size: 1rem; }
   .container { padding: 0 20px; }
   .header-top { height: 76px; gap: 12px; }
-  .btn-header { display: none; }
   .brand-logo { width: 44px; height: 58px; }
   .brand-word { height: 32px; margin-left: -13px; }
-  .header-phone { display: none; }
 
   .section { padding: 64px 0; }
   .hero { padding: 44px 0 56px; }
@@ -593,8 +580,7 @@ p { margin: 0 0 1.1em; }
 }
 
 /* ---------- Εισαγωγικό βίντεο (Αρχική) ---------- */
-.intro { background: var(--brand-tint); padding: 24px 24px 0; }
-.intro-frame { position: relative; max-width: 1132px; margin: 0 auto; aspect-ratio: 8 / 3; overflow: hidden; border-radius: var(--radius-lg); background: #FCFBF9; }
+.intro-frame { position: relative; width: 100%; aspect-ratio: 8 / 3; overflow: hidden; background: #FCFBF9; }
 .intro-frame img, .intro-frame video { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
 .intro-toggle { position: absolute; left: 14px; bottom: 14px; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: rgba(255, 255, 255, .85); color: var(--brand-ink); cursor: pointer; }
 .intro-toggle[hidden] { display: none; }
@@ -603,8 +589,18 @@ p { margin: 0 0 1.1em; }
 .intro-toggle .icon-play, .intro-toggle.is-paused .icon-pause { display: none; }
 .intro-toggle.is-paused .icon-play { display: block; }
 @media (max-width: 767px) {
-  .intro { padding: 0; }
-  .intro-frame { aspect-ratio: 6 / 7; max-height: 72vh; width: 100%; border-radius: 0; }
+  .intro-frame { aspect-ratio: 6 / 7; }
   .intro-toggle { left: auto; right: 12px; top: 12px; bottom: auto; }
 }
 @media print { .intro { display: none; } }
+
+/* ---------- Κεφαλίδα σε μία γραμμή: λογότυπο αριστερά, μενού δεξιά ---------- */
+@media (min-width: 1024px) {
+  .site-header { display: flex; align-items: center; justify-content: space-between; padding: 0 max(24px, calc((100% - 1132px) / 2)); }
+  .site-header .container { width: auto; max-width: none; margin: 0; padding: 0; }
+  .header-actions { display: none; }
+  .site-nav { border-top: 0; }
+  .site-nav ul { gap: clamp(20px, 2.4vw, 34px); }
+  .site-nav .sub { gap: 0; }
+  .site-nav .has-sub:nth-last-child(2) .sub { left: auto; right: -18px; }
+}
